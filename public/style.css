@@ -1,0 +1,17 @@
+.priority-high {
+  color: #d9534f;
+  font-weight: bold;
+}
+.priority-medium {
+  color: #f0ad4e;
+}
+.priority-low {
+  color: #5bc0de;
+}
+
+.project-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}

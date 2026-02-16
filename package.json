@@ -1,0 +1,22 @@
+{
+  "name": "mi-proyecto-express",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.1",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "bootstrapp": "^0.0.0",
+    "express": "^5.2.1",
+    "hbs": "^4.2.0",
+    "node": "^25.6.1",
+    "nodemon": "^3.1.11"
+  }
+}
